@@ -1,0 +1,6 @@
+# @package _global_
+
+defaults:
+  - override /training: training
+  - override /dataset: TMQM_SPECTO_F_REGRESSOR
+  - override /model: ???

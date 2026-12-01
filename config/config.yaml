@@ -1,0 +1,5 @@
+defaults:
+  - training: training
+  - dataset: ???
+  - model: ???
+  - _self_
